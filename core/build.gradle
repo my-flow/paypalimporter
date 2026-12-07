@@ -10,7 +10,7 @@ dependencies {
     api('org.jetbrains.kotlin:kotlin-stdlib:2.5.0')
     api('com.squareup.okio:okio:3.18.2')
     api('com.google.dagger:dagger:2.61')
-    annotationProcessor('com.google.dagger:dagger-compiler:2.60.1')
+    annotationProcessor('com.google.dagger:dagger-compiler:2.61')
     api(':paypal-core-paypalimporter:1.7.2')
     api('com.paypal.sdk:merchantsdk:2.15.122') {
         exclude group: 'com.paypal.sdk', module: 'paypal-core'
